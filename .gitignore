@@ -55,3 +55,6 @@
 .config/fish/conf.d/*.local.fish
 .config/fish/functions/__sdkman-noexport-init.sh
 .config/fish/completions/copilot.fish
+**/.claude/.cc-writes/
+.DS_Store
+.playwright-mcp/

@@ -2,7 +2,7 @@
 .DS_Store
 
 # Per-user tool state from Claude Code and the Playwright MCP server.
-# A slash anchors a pattern to the repository root, so the .claude ones need **/.
+# A separator at the start or middle anchors a pattern, so the .claude ones need **/.
 **/.claude/.cc-writes/
 **/.claude/settings.local.json
 .playwright-mcp/
