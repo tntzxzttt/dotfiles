@@ -6,7 +6,7 @@
 | -------------- | ------------------------------------------------------------------------- |
 | `00-09`        | Foundation: PATH, locale, `XDG_*`, `EDITOR`, and other exported variables |
 | `10-49`        | Tool setup and initialization (one file per tool)                         |
-| `50-79`        | Interactive use: abbreviations, key bindings, completions                 |
+| `50-79`        | Interactive use: aliases, abbreviations, key bindings, completions        |
 | `90-99`        | Overrides and final adjustments                                           |
 | `*.local.fish` | Machine-specific (gitignored; use a number matching the purpose)          |
 
@@ -19,7 +19,7 @@ runs `bash -c "source sdkman-init.sh"` during initialization in `conf.d/sdk.fish
 SDKMAN! uses Bash 4+ syntax (`${var^^}`), which is incompatible with
 the macOS default `/bin/bash` (Bash 3.2).
 
-To avoid this, `conf.d/00-path.fish` prepends `/opt/homebrew/bin` to PATH
+To avoid this, `conf.d/01-path.fish` prepends `/opt/homebrew/bin` to PATH
 so that Homebrew's Bash 5.x is resolved first. This requires:
 
 ```sh
