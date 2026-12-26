@@ -6,7 +6,7 @@
 | -------------- | ------------------------------------------------------------------------- |
 | `00-09`        | Foundation: PATH, locale, `XDG_*`, `EDITOR`, and other exported variables |
 | `10-49`        | Tool setup and initialization (one file per tool)                         |
-| `50-79`        | Interactive use: abbreviations, key bindings, completions                 |
+| `50-79`        | Interactive use: aliases, abbreviations, key bindings, completions        |
 | `90-99`        | Overrides and final adjustments                                           |
 | `*.local.fish` | Machine-specific (gitignored; use a number matching the purpose)          |
 
