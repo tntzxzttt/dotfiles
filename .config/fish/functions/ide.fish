@@ -18,7 +18,7 @@ function ide -d "Open a tmux/herdr IDE layout with neovim, claude, and two termi
 
     # On a wide window, the top row fits two claude panes next to nvim
     # (60% / 20% / 20%); otherwise it stays nvim + a single claude (80% / 20%).
-    set -l wide_threshold 300
+    set -l wide_threshold 280
 
     # If inside tmux with a single pane, create the IDE layout
     if set -q TMUX
